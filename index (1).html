@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orgamic – Healthy Organic Food</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style tgs4.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo" onclick="showPage('home')">🌿 ORGAMIC</a>
+      <nav class="nav-links">
+        <a href="#" onclick="showPage('home')" class="nav-a active" id="nav-home">Home</a>
+        <a href="#" onclick="showPage('products')" class="nav-a" id="nav-products">Shop</a>
+        <a href="#" onclick="showPage('vegetables')" class="nav-a" id="nav-vegetables">Organic Vegetables</a>
+        <a href="#" class="nav-a">About</a>
+      </nav>
+      <button class="btn-nav">Log In</button>
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()">☰</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#" onclick="showPage('home');toggleMenu()">Home</a>
+      <a href="#" onclick="showPage('products');toggleMenu()">Shop</a>
+      <a href="#" onclick="showPage('vegetables');toggleMenu()">Organic Vegetables</a>
+      <a href="#">About</a>
+    </div>
+  </header>
+
+  <!-- ========================================================
+       PAGE: HOME
+  ======================================================== -->
+  <div id="page-home" class="page active">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg-decor"></div>
+      <div class="hero-text fade-up">
+        <span class="hero-tag">100% Certified Organic</span>
+        <h1>Healthy<br /><em>Organic</em><br />Food</h1>
+        <p>Fresh from nature, delivered straight to your table. Nourish your body with the finest organic produce crafted by local farmers.</p>
+        <div class="hero-cta">
+          <a href="#" class="btn-primary" onclick="showPage('products')">Shop Now →</a>
+          <a href="#" class="btn-ghost">Learn More</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>500+</strong><span>Products</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><strong>20K+</strong><span>Customers</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><strong>100%</strong><span>Organic</span></div>
+        </div>
+      </div>
+      <div class="hero-visual fade-up delay-2">
+        <div class="hero-blob">
+          <div class="floating-card card-1">🍅 <span>Tomatoes<br/><small>$4.99 / kg</small></span></div>
+          <div class="hero-center-emoji">🥑</div>
+          <div class="floating-card card-2">🥦 <span>Broccoli<br/><small>$3.49 / kg</small></span></div>
+          <div class="floating-card card-3">🍯 <span>Honey<br/><small>$12.99</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES STRIP -->
+    <section class="features-strip">
+      <div class="feature-item">
+        <span class="feat-icon">🚚</span>
+        <div><strong>Free Delivery</strong><p>Orders above $50</p></div>
+      </div>
+      <div class="feature-item">
+        <span class="feat-icon">🌱</span>
+        <div><strong>100% Organic</strong><p>No pesticides</p></div>
+      </div>
+      <div class="feature-item">
+        <span class="feat-icon">♻️</span>
+        <div><strong>Eco Packaging</strong><p>Zero waste</p></div>
+      </div>
+      <div class="feature-item">
+        <span class="feat-icon">⭐</span>
+        <div><strong>Top Rated</strong><p>4.9 / 5 stars</p></div>
+      </div>
+    </section>
+
+    <!-- OUR PRODUCTS (preview) -->
+    <section class="products-section">
+      <div class="section-header">
+        <span class="section-tag">Fresh &amp; Natural</span>
+        <h2 class="section-title">Our Products</h2>
+        <p class="section-sub">Handpicked seasonal produce from trusted local farms</p>
+      </div>
+      <div class="product-grid">
+        <div class="product-card">
+          <div class="product-img" style="background:#fff0ef;">🍅</div>
+          <div class="product-badge">Best Seller</div>
+          <div class="product-info">
+            <span class="product-name">Cherry Tomatoes</span>
+            <div class="product-meta"><span class="product-weight">500g</span><span class="product-stars">★★★★★</span></div>
+            <div class="product-bottom"><span class="product-price">$5.99</span><button class="btn-add">+</button></div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-img" style="background:#fff9e6;">🍯</div>
+          <div class="product-badge badge-new">New</div>
+          <div class="product-info">
+            <span class="product-name">Raw Honey</span>
+            <div class="product-meta"><span class="product-weight">250ml</span><span class="product-stars">★★★★★</span></div>
+            <div class="product-bottom"><span class="product-price">$12.99</span><button class="btn-add">+</button></div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-img" style="background:#eef7ee;">🥦</div>
+          <div class="product-info">
+            <span class="product-name">Fresh Broccoli</span>
+            <div class="product-meta"><span class="product-weight">400g</span><span class="product-stars">★★★★☆</span></div>
+            <div class="product-bottom"><span class="product-price">$3.49</span><button class="btn-add">+</button></div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-img" style="background:#fef5e7;">🌰</div>
+          <div class="product-info">
+            <span class="product-name">Mixed Nuts</span>
+            <div class="product-meta"><span class="product-weight">300g</span><span class="product-stars">★★★★★</span></div>
+            <div class="product-bottom"><span class="product-price">$9.99</span><button class="btn-add">+</button></div>
+          </div>
+        </div>
+      </div>
+      <div class="center-btn">
+        <a href="#" class="btn-primary" onclick="showPage('products')">View All Products →</a>
+      </div>
+    </section>
+
+    <!-- PROMO BANNERS -->
+    <section class="promo-section">
+      <div class="promo-card promo-green" onclick="showPage('vegetables')">
+        <div class="promo-emoji-wrap">🥑</div>
+        <div class="promo-text">
+          <span class="promo-tag">Featured Collection</span>
+          <h3>Organic<br />Vegetables</h3>
+          <p>Farm-fresh greens, roots &amp; herbs — delivered in 24 hours.</p>
+          <a href="#" class="btn-promo" onclick="showPage('vegetables')">Explore Now →</a>
+        </div>
+      </div>
+      <div class="promo-card promo-cream">
+        <div class="promo-emoji-wrap">🌾</div>
+        <div class="promo-text">
+          <span class="promo-tag">Our Promise</span>
+          <h3>Natural<br />&amp; Healthy</h3>
+          <p>Zero chemicals. Zero additives. 100% grown with love and care for you and the planet.</p>
+          <a href="#" class="btn-promo-outline">Learn More →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+      <div class="section-header">
+        <span class="section-tag">Reviews</span>
+        <h2 class="section-title">What Our Customers Say</h2>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"The freshest vegetables I've ever tasted. You can really feel the difference with organic produce!"</p>
+          <div class="testi-author"><span class="testi-avatar">👩</span><strong>Sarah M.</strong></div>
+        </div>
+        <div class="testi-card testi-featured">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Orgamic changed how my family eats. The delivery is always on time and the packaging is eco-friendly. Highly recommend!"</p>
+          <div class="testi-author"><span class="testi-avatar">👨</span><strong>David K.</strong></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Their raw honey is absolutely incredible. Best quality I've found anywhere — and the price is very fair."</p>
+          <div class="testi-author"><span class="testi-avatar">👩</span><strong>Lisa T.</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+      <div class="newsletter-inner">
+        <span class="nl-tag">Stay Fresh</span>
+        <h2>Get Weekly Organic Tips &amp; Deals</h2>
+        <p>Join 20,000+ members who receive fresh content every week.</p>
+        <div class="nl-form">
+          <input type="email" placeholder="Enter your email address" />
+          <button class="btn-primary">Subscribe</button>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- end page-home -->
+
+
+  <!-- ========================================================
+       PAGE: OUR PRODUCTS (SHOP)
+  ======================================================== -->
+  <div id="page-products" class="page">
+
+    <section class="page-hero page-hero-products">
+      <div class="page-hero-text fade-up">
+        <span class="section-tag">Fresh Every Day</span>
+        <h1>Our Products</h1>
+        <p>Browse our full catalogue of certified organic food &amp; pantry essentials.</p>
+      </div>
+    </section>
+
+    <section class="filter-section">
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterProducts('all', this)">All</button>
+        <button class="filter-btn" onclick="filterProducts('vegetables', this)">Vegetables</button>
+        <button class="filter-btn" onclick="filterProducts('fruits', this)">Fruits</button>
+        <button class="filter-btn" onclick="filterProducts('pantry', this)">Pantry</button>
+        <button class="filter-btn" onclick="filterProducts('dairy', this)">Dairy &amp; Eggs</button>
+        <button class="filter-btn" onclick="filterProducts('grains', this)">Grains</button>
+      </div>
+    </section>
+
+    <section class="products-section" style="padding-top:0">
+      <div class="product-grid product-grid-big" id="productGrid">
+
+        <div class="product-card" data-cat="vegetables">
+          <div class="product-img" style="background:#eef7ee;">🥦</div>
+          <div class="product-badge">Best Seller</div>
+          <div class="product-info"><span class="product-name">Fresh Broccoli</span><div class="product-meta"><span class="product-weight">400g</span><span class="product-stars">★★★★☆</span></div><div class="product-bottom"><span class="product-price">$3.49</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-cat="vegetables">
+          <div class="product-img" style="background:#fff0ef;">🍅</div>
+          <div class="product-badge">Best Seller</div>
+          <div class="product-info"><span class="product-name">Cherry Tomatoes</span><div class="product-meta"><span class="product-weight">500g</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$5.99</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-cat="vegetables">
+          <div class="product-img" style="background:#f0fff4;">🥕</div>
+          <div class="product-info"><span class="product-name">Organic Carrots</span><div class="product-meta"><span class="product-weight">1 kg</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$4.29</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-cat="vegetables">
+          <div class="product-img" style="background:#f8f0ff;">🧅</div>
+          <div class="product-info"><span class="product-name">Red Onions</span><div class="product-meta"><span class="product-weight">1 kg</span><span class="product-stars">★★★★☆</span></div><div class="product-bottom"><span class="product-price">$2.99</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-cat="vegetables">
+          <div class="product-img" style="background:#fffde7;">🌽</div>
+          <div class="product-badge badge-new">New</div>
+          <div class="product-info"><span class="product-name">Sweet Corn</span><div class="product-meta"><span class="product-weight">3 pcs</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$3.99</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-cat="vegetables">
+          <div class="product-img" style="background:#f0faf5;">🥬</div>
+          <div class="product-info"><span class="product-name">Baby Spinach</span><div class="product-meta"><span class="product-weight">200g</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$4.49</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-cat="fruits">
+          <div class="product-img" style="background:#fff5f5;">🍓</div>
+          <div class="product-badge">Best Seller</div>
+          <div class="product-info"><span class="product-name">Strawberries</span><div class="product-meta"><span class="product-weight">400g</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$6.99</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-cat="fruits">
+          <div class="product-img" style="background:#eef7ee;">🍏</div>
+          <div class="product-info"><span class="product-name">Green Apple</span><div class="product-meta"><span class="product-weight">6 pcs</span><span class="product-stars">★★★★☆</span></div><div class="product-bottom"><span class="product-price">$5.49</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-cat="fruits">
+          <div class="product-img" style="background:#fef9ec;">🍌</div>
+          <div class="product-badge badge-new">New</div>
+          <div class="product-info"><span class="product-name">Cavendish Banana</span><div class="product-meta"><span class="product-weight">1 bunch</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$2.99</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-cat="fruits">
+          <div class="product-img" style="background:#fff0f5;">🍇</div>
+          <div class="product-info"><span class="product-name">Red Grapes</span><div class="product-meta"><span class="product-weight">500g</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$7.99</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-cat="fruits">
+          <div class="product-img" style="background:#fff8ef;">🍊</div>
+          <div class="product-info"><span class="product-name">Navel Orange</span><div class="product-meta"><span class="product-weight">5 pcs</span><span class="product-stars">★★★★☆</span></div><div class="product-bottom"><span class="product-price">$5.29</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-cat="pantry">
+          <div class="product-img" style="background:#fff9e6;">🍯</div>
+          <div class="product-badge badge-new">New</div>
+          <div class="product-info"><span class="product-name">Raw Honey</span><div class="product-meta"><span class="product-weight">250ml</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$12.99</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-cat="pantry">
+          <div class="product-img" style="background:#fef5e7;">🌰</div>
+          <div class="product-info"><span class="product-name">Mixed Nuts</span><div class="product-meta"><span class="product-weight">300g</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$9.99</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-cat="pantry">
+          <div class="product-img" style="background:#f5f0e8;">🫒</div>
+          <div class="product-info"><span class="product-name">Extra Virgin Olive Oil</span><div class="product-meta"><span class="product-weight">500ml</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$18.99</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-cat="pantry">
+          <div class="product-img" style="background:#fdf8f0;">🫙</div>
+          <div class="product-info"><span class="product-name">Organic Peanut Butter</span><div class="product-meta"><span class="product-weight">400g</span><span class="product-stars">★★★★☆</span></div><div class="product-bottom"><span class="product-price">$8.49</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-cat="pantry">
+          <div class="product-img" style="background:#f0f5ff;">🧂</div>
+          <div class="product-info"><span class="product-name">Himalayan Pink Salt</span><div class="product-meta"><span class="product-weight">500g</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$6.99</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-cat="dairy">
+          <div class="product-img" style="background:#fffef0;">🥚</div>
+          <div class="product-badge">Best Seller</div>
+          <div class="product-info"><span class="product-name">Free-Range Eggs</span><div class="product-meta"><span class="product-weight">12 pcs</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$6.49</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-cat="dairy">
+          <div class="product-img" style="background:#f8f9ff;">🧀</div>
+          <div class="product-info"><span class="product-name">Organic Cheese</span><div class="product-meta"><span class="product-weight">200g</span><span class="product-stars">★★★★☆</span></div><div class="product-bottom"><span class="product-price">$7.99</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-cat="dairy">
+          <div class="product-img" style="background:#f0faff;">🥛</div>
+          <div class="product-info"><span class="product-name">Organic Whole Milk</span><div class="product-meta"><span class="product-weight">1 L</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$4.99</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-cat="grains">
+          <div class="product-img" style="background:#fdf8ef;">🌾</div>
+          <div class="product-info"><span class="product-name">Whole Grain Oats</span><div class="product-meta"><span class="product-weight">1 kg</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$5.49</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-cat="grains">
+          <div class="product-img" style="background:#f9faf0;">🍚</div>
+          <div class="product-badge badge-new">New</div>
+          <div class="product-info"><span class="product-name">Brown Rice</span><div class="product-meta"><span class="product-weight">2 kg</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$7.99</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-cat="grains">
+          <div class="product-img" style="background:#fef9ef;">🫓</div>
+          <div class="product-info"><span class="product-name">Whole Wheat Flour</span><div class="product-meta"><span class="product-weight">1 kg</span><span class="product-stars">★★★★☆</span></div><div class="product-bottom"><span class="product-price">$4.49</span><button class="btn-add">+</button></div></div>
+        </div>
+
+      </div>
+    </section>
+
+  </div><!-- end page-products -->
+
+
+  <!-- ========================================================
+       PAGE: ORGANIC VEGETABLES
+  ======================================================== -->
+  <div id="page-vegetables" class="page">
+
+    <section class="page-hero page-hero-veg">
+      <div class="page-hero-text fade-up">
+        <span class="section-tag">Farm to Table</span>
+        <h1>Organic Vegetables</h1>
+        <p>Grown without chemicals. Harvested fresh daily. Delivered within 24 hours.</p>
+      </div>
+      <div class="page-hero-deco">🥦 🥕 🧅 🌽 🥬 🍅</div>
+    </section>
+
+    <!-- WHY ORGANIC -->
+    <section class="why-organic">
+      <div class="section-header">
+        <span class="section-tag">Why Choose Us</span>
+        <h2 class="section-title">Why Organic Matters</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <span class="why-icon">🌱</span>
+          <h4>No Pesticides</h4>
+          <p>Our vegetables are grown 100% free from synthetic pesticides and harmful chemicals.</p>
+        </div>
+        <div class="why-card">
+          <span class="why-icon">💪</span>
+          <h4>More Nutrients</h4>
+          <p>Studies show organic produce contains up to 50% more antioxidants than conventional farming.</p>
+        </div>
+        <div class="why-card">
+          <span class="why-icon">🌍</span>
+          <h4>Better for Earth</h4>
+          <p>Organic farming builds healthy soil, conserves water, and reduces pollution naturally.</p>
+        </div>
+        <div class="why-card">
+          <span class="why-icon">🤝</span>
+          <h4>Support Local Farms</h4>
+          <p>Every purchase directly supports small, sustainable family farms in your region.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- VEGETABLE CATEGORIES -->
+    <section class="veg-categories products-section" style="background:var(--cream);">
+      <div class="section-header">
+        <span class="section-tag">Browse By Type</span>
+        <h2 class="section-title">Vegetable Categories</h2>
+      </div>
+      <div class="cat-grid">
+        <div class="cat-card" onclick="filterVeg('leafy', null)">
+          <span class="cat-emoji">🥬</span>
+          <strong>Leafy Greens</strong>
+          <p>Spinach, Kale, Lettuce</p>
+        </div>
+        <div class="cat-card" onclick="filterVeg('roots', null)">
+          <span class="cat-emoji">🥕</span>
+          <strong>Root Vegetables</strong>
+          <p>Carrot, Beet, Radish</p>
+        </div>
+        <div class="cat-card" onclick="filterVeg('brassica', null)">
+          <span class="cat-emoji">🥦</span>
+          <strong>Brassica</strong>
+          <p>Broccoli, Cauliflower, Cabbage</p>
+        </div>
+        <div class="cat-card" onclick="filterVeg('alliums', null)">
+          <span class="cat-emoji">🧅</span>
+          <strong>Alliums</strong>
+          <p>Onion, Garlic, Leek</p>
+        </div>
+        <div class="cat-card" onclick="filterVeg('nightshade', null)">
+          <span class="cat-emoji">🍅</span>
+          <strong>Nightshades</strong>
+          <p>Tomato, Pepper, Eggplant</p>
+        </div>
+        <div class="cat-card" onclick="filterVeg('gourds', null)">
+          <span class="cat-emoji">🥒</span>
+          <strong>Gourds</strong>
+          <p>Cucumber, Zucchini, Pumpkin</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- VEG PRODUCTS GRID -->
+    <section class="products-section">
+      <div class="section-header">
+        <span class="section-tag">All Vegetables</span>
+        <h2 class="section-title">Fresh Picks Today</h2>
+        <p class="section-sub">Harvested this morning, in your kitchen tonight</p>
+      </div>
+
+      <div class="veg-filter-bar">
+        <button class="filter-btn active" onclick="filterVeg('all', this)">All</button>
+        <button class="filter-btn" onclick="filterVeg('leafy', this)">Leafy Greens</button>
+        <button class="filter-btn" onclick="filterVeg('roots', this)">Root Vegetables</button>
+        <button class="filter-btn" onclick="filterVeg('brassica', this)">Brassica</button>
+        <button class="filter-btn" onclick="filterVeg('alliums', this)">Alliums</button>
+        <button class="filter-btn" onclick="filterVeg('nightshade', this)">Nightshades</button>
+        <button class="filter-btn" onclick="filterVeg('gourds', this)">Gourds</button>
+      </div>
+
+      <div class="product-grid product-grid-big" id="vegGrid">
+
+        <div class="product-card" data-veg="leafy">
+          <div class="product-img" style="background:#eef7ee;">🥬</div>
+          <div class="product-badge">Fresh Today</div>
+          <div class="product-info"><span class="product-name">Baby Spinach</span><div class="product-meta"><span class="product-weight">200g</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$4.49</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-veg="leafy">
+          <div class="product-img" style="background:#e8f5e8;">🥗</div>
+          <div class="product-info"><span class="product-name">Mixed Salad Greens</span><div class="product-meta"><span class="product-weight">150g</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$5.29</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-veg="leafy">
+          <div class="product-img" style="background:#f0faf5;">🌿</div>
+          <div class="product-info"><span class="product-name">Fresh Kale</span><div class="product-meta"><span class="product-weight">250g</span><span class="product-stars">★★★★☆</span></div><div class="product-bottom"><span class="product-price">$3.99</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-veg="leafy">
+          <div class="product-img" style="background:#e6f9f0;">🫛</div>
+          <div class="product-badge badge-new">New</div>
+          <div class="product-info"><span class="product-name">Snow Peas</span><div class="product-meta"><span class="product-weight">300g</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$4.79</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-veg="leafy">
+          <div class="product-img" style="background:#eafaf1;">🌱</div>
+          <div class="product-info"><span class="product-name">Bean Sprouts</span><div class="product-meta"><span class="product-weight">150g</span><span class="product-stars">★★★★☆</span></div><div class="product-bottom"><span class="product-price">$2.49</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-veg="roots">
+          <div class="product-img" style="background:#fff5ec;">🥕</div>
+          <div class="product-badge">Best Seller</div>
+          <div class="product-info"><span class="product-name">Organic Carrots</span><div class="product-meta"><span class="product-weight">1 kg</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$4.29</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-veg="roots">
+          <div class="product-img" style="background:#fdf0f5;">🪷</div>
+          <div class="product-info"><span class="product-name">Red Beetroot</span><div class="product-meta"><span class="product-weight">500g</span><span class="product-stars">★★★★☆</span></div><div class="product-bottom"><span class="product-price">$3.49</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-veg="roots">
+          <div class="product-img" style="background:#faf9f0;">🥔</div>
+          <div class="product-info"><span class="product-name">Sweet Potato</span><div class="product-meta"><span class="product-weight">1 kg</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$4.99</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-veg="roots">
+          <div class="product-img" style="background:#f5f5f0;">🫚</div>
+          <div class="product-info"><span class="product-name">White Radish</span><div class="product-meta"><span class="product-weight">500g</span><span class="product-stars">★★★★☆</span></div><div class="product-bottom"><span class="product-price">$2.99</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-veg="brassica">
+          <div class="product-img" style="background:#eef7ee;">🥦</div>
+          <div class="product-badge">Best Seller</div>
+          <div class="product-info"><span class="product-name">Fresh Broccoli</span><div class="product-meta"><span class="product-weight">400g</span><span class="product-stars">★★★★☆</span></div><div class="product-bottom"><span class="product-price">$3.49</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-veg="brassica">
+          <div class="product-img" style="background:#f8fff8;">🥦</div>
+          <div class="product-info"><span class="product-name">Cauliflower</span><div class="product-meta"><span class="product-weight">500g</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$4.29</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-veg="brassica">
+          <div class="product-img" style="background:#f2faf2;">🥬</div>
+          <div class="product-info"><span class="product-name">Green Cabbage</span><div class="product-meta"><span class="product-weight">700g</span><span class="product-stars">★★★★☆</span></div><div class="product-bottom"><span class="product-price">$3.79</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-veg="alliums">
+          <div class="product-img" style="background:#f8f0ff;">🧅</div>
+          <div class="product-info"><span class="product-name">Red Onions</span><div class="product-meta"><span class="product-weight">1 kg</span><span class="product-stars">★★★★☆</span></div><div class="product-bottom"><span class="product-price">$2.99</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-veg="alliums">
+          <div class="product-img" style="background:#fffff0;">🧄</div>
+          <div class="product-badge">Best Seller</div>
+          <div class="product-info"><span class="product-name">Organic Garlic</span><div class="product-meta"><span class="product-weight">200g</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$3.79</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-veg="alliums">
+          <div class="product-img" style="background:#f0f8f0;">🌿</div>
+          <div class="product-badge badge-new">New</div>
+          <div class="product-info"><span class="product-name">Spring Leek</span><div class="product-meta"><span class="product-weight">3 pcs</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$3.49</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-veg="nightshade">
+          <div class="product-img" style="background:#fff0ef;">🍅</div>
+          <div class="product-badge">Best Seller</div>
+          <div class="product-info"><span class="product-name">Cherry Tomatoes</span><div class="product-meta"><span class="product-weight">500g</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$5.99</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-veg="nightshade">
+          <div class="product-img" style="background:#f5eeff;">🍆</div>
+          <div class="product-info"><span class="product-name">Purple Eggplant</span><div class="product-meta"><span class="product-weight">600g</span><span class="product-stars">★★★★☆</span></div><div class="product-bottom"><span class="product-price">$4.49</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-veg="nightshade">
+          <div class="product-img" style="background:#fff5ef;">🫑</div>
+          <div class="product-badge badge-new">New</div>
+          <div class="product-info"><span class="product-name">Sweet Bell Pepper</span><div class="product-meta"><span class="product-weight">3 pcs</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$4.99</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-veg="gourds">
+          <div class="product-img" style="background:#edfaf5;">🥒</div>
+          <div class="product-info"><span class="product-name">English Cucumber</span><div class="product-meta"><span class="product-weight">2 pcs</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$3.29</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-veg="gourds">
+          <div class="product-img" style="background:#fffbef;">🎃</div>
+          <div class="product-info"><span class="product-name">Butternut Pumpkin</span><div class="product-meta"><span class="product-weight">1 kg</span><span class="product-stars">★★★★★</span></div><div class="product-bottom"><span class="product-price">$5.99</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-veg="gourds">
+          <div class="product-img" style="background:#f0faf8;">🥒</div>
+          <div class="product-badge badge-new">New</div>
+          <div class="product-info"><span class="product-name">Zucchini</span><div class="product-meta"><span class="product-weight">500g</span><span class="product-stars">★★★★☆</span></div><div class="product-bottom"><span class="product-price">$3.79</span><button class="btn-add">+</button></div></div>
+        </div>
+
+        <div class="product-card" data-veg="gourds">
+          <div class="product-img" style="background:#f5fff0;">🍈</div>
+          <div class="product-info"><span class="product-name">Bitter Melon</span><div class="product-meta"><span class="product-weight">300g</span><span class="product-stars">★★★★☆</span></div><div class="product-bottom"><span class="product-price">$2.89</span><button class="btn-add">+</button></div></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- STORAGE TIPS -->
+    <section class="tips-section">
+      <div class="section-header">
+        <span class="section-tag">Tips &amp; Tricks</span>
+        <h2 class="section-title">How to Store Your Vegetables</h2>
+      </div>
+      <div class="tips-grid">
+        <div class="tip-card">
+          <span class="tip-icon">❄️</span>
+          <h4>Refrigerate Properly</h4>
+          <p>Most leafy greens and root vegetables last longer in the crisper drawer wrapped lightly in a damp cloth.</p>
+        </div>
+        <div class="tip-card">
+          <span class="tip-icon">🌡️</span>
+          <h4>Room Temperature</h4>
+          <p>Tomatoes, onions, and garlic should be kept at room temperature away from direct sunlight.</p>
+        </div>
+        <div class="tip-card">
+          <span class="tip-icon">💧</span>
+          <h4>Wash Before Use</h4>
+          <p>Always wash vegetables right before use — not before storing — to prevent premature spoilage.</p>
+        </div>
+        <div class="tip-card">
+          <span class="tip-icon">🥡</span>
+          <h4>Separate Ethylene Producers</h4>
+          <p>Keep apples and onions away from other vegetables as they emit ethylene which speeds up ripening.</p>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- end page-vegetables -->
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">🌿 ORGAMIC</div>
+        <p>Bringing nature's best to your table. Fresh, organic, sustainable — always.</p>
+        <div class="social-icons">
+          <a href="#" class="social-icon">f</a>
+          <a href="#" class="social-icon">ig</a>
+          <a href="#" class="social-icon">tw</a>
+        </div>
+      </div>
+      <div class="footer-links-group">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#" onclick="showPage('products')">All Products</a></li>
+          <li><a href="#" onclick="showPage('vegetables')">Vegetables</a></li>
+          <li><a href="#">Fruits</a></li>
+          <li><a href="#">Pantry</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Our Farms</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Orgamic. All rights reserved. Made with 🌿 for a healthier planet.</p>
+    </div>
+  </footer>
+
+  <script>
+    function showPage(page) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.getElementById('page-' + page).classList.add('active');
+      document.querySelectorAll('.nav-a').forEach(a => a.classList.remove('active'));
+      const navEl = document.getElementById('nav-' + page);
+      if (navEl) navEl.classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function filterProducts(cat, btn) {
+      document.querySelectorAll('#productGrid .product-card').forEach(card => {
+        card.style.display = (cat === 'all' || card.dataset.cat === cat) ? '' : 'none';
+      });
+      document.querySelectorAll('.filter-section .filter-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+    }
+
+    function filterVeg(type, btn) {
+      document.querySelectorAll('#vegGrid .product-card').forEach(card => {
+        card.style.display = (type === 'all' || card.dataset.veg === type) ? '' : 'none';
+      });
+      document.querySelectorAll('.veg-filter-bar .filter-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      // scroll to grid
+      document.getElementById('vegGrid').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function toggleMenu() {
+      document.getElementById('mobileMenu').classList.toggle('open');
+    }
+  </script>
+
+</body>
+</html>
